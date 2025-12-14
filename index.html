@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tapak Kisah: Temukan Cerita di Setiap Langkah</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <img src="logo-beige.jpeg" alt="Logo Tapak Kisah" class="site-logo"> 
+            Tapak Kisah
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#tours">Paket Tur</a></li>
+                <li><a href="#services">Layanan</a></li>
+                <li><a href="#my-trips">My Trips</a></li>
+                <li><a href="#gallery">Galeri</a></li> 
+                <li><a href="#about">Tentang Kami</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Tapak Kisah</h1>
+                <h2>Temukan Cerita di Setiap Langkah</h2>
+                <a href="#tours" class="cta-button">Jelajahi Sekarang</a>
+            </div>
+        </section>
+
+        <section id="tours" class="tour-packages">
+            <h3>Paket Tur Pilihan</h3>
+            <div class="tour-grid">
+                
+                <div class="tour-card">
+                    <h4>Bali</h4>
+                    <p class="duration">3 Hari / 2 Malam</p>
+                    <p class="price">Rp 4.176.000 / pax</p>
+                    <p class="description">Jelajahi keindahan budaya dan alam Bali yang ikonik.</p>
+                    <button class="btn-detail" onclick="openDetailModal('Bali')">Lihat Detail</button>
+                </div>
+
+                <div class="tour-card">
+                    <h4>Yogyakarta (Jogja)</h4>
+                    <p class="duration">3 Hari / 2 Malam</p>
+                    <p class="price">Rp 2.755.000 / pax</p>
+                    <p class="description">Petualangan budaya di jantung Jawa, penuh sejarah dan keramahan.</p>
+                    <button class="btn-detail" onclick="openDetailModal('Yogyakarta')">Lihat Detail</button>
+                </div>
+
+                <div class="tour-card">
+                    <h4>Sumba</h4>
+                    <p class="duration">4 Hari / 3 Malam</p>
+                    <p class="price">Rp 3.037.750 / pax</p>
+                    <p class="description">Nikmati padang savana yang megah dan pantai-pantai yang tersembunyi.</p>
+                    <button class="btn-detail" onclick="openDetailModal('Sumba')">Lihat Detail</button>
+                </div>
+                
+                <div class="tour-card">
+                    <h4>Medan</h4>
+                    <p class="duration">3 Hari / 2 Malam</p>
+                    <p class="price">Rp 4.625.500 / pax</p>
+                    <p class="description">Jelajahi Danau Toba yang memukau dan warisan kuliner yang kaya.</p>
+                    <button class="btn-detail" onclick="openDetailModal('Medan')">Lihat Detail</button>
+                </div>
+                
+                <div class="tour-card">
+                    <h4>Lombok</h4>
+                    <p class="duration">3 Hari / 2 Malam</p>
+                    <p class="price">Rp 3.987.500 / pax</p>
+                    <p class="description">Nikmati keindahan pantai dan gunung Rinjani di Pulau Seribu Masjid.</p>
+                    <button class="btn-detail" onclick="openDetailModal('Lombok')">Lihat Detail</button>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <h3>Layanan Kami</h3>
+            <div class="service-grid">
+                <div class="service-card">
+                    <h4>Dokumentasi Profesional</h4>
+                    <p>Abadikan momen terbaik Anda dengan Layanan Fotografer.</p>
+                </div>
+                <div class="service-card">
+                    <h4>Pembayaran Fleksibel</h4>
+                    <p>Bayar lunas atau Cicil hingga 4 kali. Rencanakan perjalanan tanpa beban.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="my-trips" class="my-trips-section">
+            <h3>Riwayat Perjalanan Anda (My Trips)</h3>
+            <div id="trips-list" class="tour-grid">
+                <p>Belum ada perjalanan yang dipesan. Mulai jelajahi sekarang!</p>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+            <h3>📸 Galeri Dokumentasi Perjalanan</h3>
+            <p class="info-text">Lihat hasil jepretan terbaik dari fotografer profesional kami di setiap destinasi. Dokumentasi lengkap akan dibagikan setelah tur Anda berakhir.</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="bali-NEWEST-2.jpg">
+                </div>
+                <div class="gallery-item">
+                    <img src="jogja-NEWEST.webp">
+                </div>
+                <div class="gallery-item">
+                    <img src="sumba-NEWEST.jpg">
+                </div>
+                <div class="gallery-item">
+                    <img src="medan-NEWEST.webp">
+                </div>
+                </div>
+            <p class="info-text more-info">Tertarik mendapatkan dokumentasi seperti ini? Pesan paket tur kami sekarang, dokumentasi profesional sudah termasuk!</p>
+        </section>
+
+        <section id="about" class="about-section">
+            <h3>🤝 Tentang Tapak Kisah</h3>
+            
+            <div class="profile-container">
+                <div class="profile-text">
+                   <img src="logo-png.png" alt="Logo Tapak Kisah" class="about-logo"> 
+                   
+                    <div class="profile-content-wrapper"> <h4>Profil Perusahaan</h4>
+                        <p>Tapak Kisah adalah perusahaan yang bergerak di bidang pariwisata digital. Kami menyediakan platform website perjalanan berbasis budaya yang menghubungkan wisatawan dengan pengalaman autentik di berbagai daerah Indonesia. Melalui web kami, pengguna dapat memesan paket perjalanan, menikmati wisata kekinian di daerah setempat dan pengguna tidak hanya menjelajahi destinasi wisata tetapi juga mengetahui sejarah dan budaya.</p>
+                    </div>
+                
+                <div class="vision-mission-grid">
+                    <div>
+                        <h4>Visi</h4>
+                        <p>Menjadi platform wisata terintegrasi yang membantu setiap orang menemukan pengalaman berharga dan cerita pribadi di setiap perjalanan.</p>
+                    </div>
+                    <div>
+                        <h4>Misi</h4>
+                        <ul>
+                            <li>Menyediakan paket tur dengan harga transparan dan skema pembayaran yang fleksibel.</li>
+                            <li>Mengutamakan pengalaman autentik dan budaya lokal.</li>
+                            <li>Memastikan setiap pelanggan mendapatkan dokumentasi foto dan video profesional.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <hr>
+
+            <h4>Tim Kami</h4>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="images/ceo.jpg" alt="Foto CEO">
+                    <h5>Keisha Maritza</h5>
+                    <p class="position">CEO</p>
+                </div>
+                <div class="team-member">
+                    <img src="nayila-image.jpeg" alt="Foto VCEO">
+                    <h5>Faiza Nayila Fauzy</h5>
+                    <p class="position">VCEO</p>
+                </div>
+                <div class="team-member">
+                    <img src="clayden-image.jpeg" alt="Foto CFO">
+                    <h5>Clayden Lorentzhoa</h5>
+                    <p class="position">CFO</p>
+                </div>
+                <div class="team-member">
+                    <img src="risa-image.jpeg" alt="Foto VCFO">
+                    <h5>Risa Desi Ananda</h5>
+                    <p class="position">VCFO</p>
+                </div>
+                <div class="team-member">
+                    <img src="keyren-image.jpeg" alt="Foto COO">
+                    <h5>Keyren Airene Lumban Tobing</h5>
+                    <p class="position">COO</p>
+                </div>
+                <div class="team-member">
+                    <img src="muti-image.jpeg" alt="Foto CMO">
+                    <h5>Mutiara Sabilila</h5>
+                    <p class="position">CMO</p>
+                </div>
+                <div class="team-member">
+                    <img src="yuri-image.jpeg" alt="Foto CTO">
+                    <h5>Ni Putu Cahaya Karmanita Yuriputri</h5>
+                    <p class="position">CTO</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Tapak Kisah. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+    
+    <div id="detail-modal" class="modal-overlay hidden">
+        <div class="modal-content detail-content">
+            <span class="close-button" onclick="closeDetailModal()">&times;</span>
+            <h3 id="detail-modal-title">Detail Tur</h3>
+
+            <div class="detail-section">
+                <h4>Deskripsi Singkat</h4>
+                <p id="detail-description"></p>
+                <p><strong>Durasi:</strong> <span id="detail-duration"></span></p>
+            </div>
+
+            <div class="detail-section">
+                <h4>Harga Dasar</h4>
+                <p class="price-detail"><span id="detail-price"></span> / pax</p>
+            </div>
+
+            <div class="detail-section">
+                <h4>Itinerary (Garis Besar)</h4>
+                <ul id="detail-itinerary-list"></ul>
+            </div>
+            
+            <div class="detail-section">
+                <h4>Termasuk (Includes)</h4>
+                <ul id="detail-includes-list" class="includes-list"></ul>
+            </div>
+            
+            <div class="detail-section">
+                <h4>Tidak Termasuk (Excludes)</h4>
+                <ul id="detail-excludes-list" class="excludes-list"></ul>
+            </div>
+            
+            <button id="detail-booking-button" class="cta-button" onclick="handleDetailBooking(this)">Pesan Paket Ini</button>
+            <p class="info-text" style="text-align: center; margin-top: 10px;">Anda dapat menyesuaikan jumlah peserta dan tipe pembayaran di langkah berikutnya.</p>
+
+        </div>
+    </div>
+
+    <div id="booking-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeBookingModal()">&times;</span>
+            <h4 id="modal-tour-name">Pesan Tur: [Nama Tur]</h4>
+            <form id="booking-form">
+                
+                <fieldset class="form-step">
+                    <legend>Langkah 1: Detail Perjalanan</legend>
+                    <label for="date">Tanggal Perjalanan:</label>
+                    <input type="date" id="date" required>
+                    
+                    <label for="participants">Jumlah Peserta (pax):</label>
+                    <input type="number" id="participants" min="1" value="1" required>
+                </fieldset>
+                
+                <fieldset class="form-step">
+                    <legend>Langkah 2: Tipe Pembayaran</legend>
+                    <div class="radio-group">
+                        <input type="radio" id="payment-full" name="payment-type" value="Lunas" checked onchange="updatePaymentType()">
+                        <label for="payment-full">Lunas (100% di awal)</label>
+                        <input type="radio" id="payment-installment" name="payment-type" value="Cicil" onchange="updatePaymentType()">
+                        <label for="payment-installment">Cicil (DP 30%, sisanya 3x)</label>
+                    </div>
+                    
+                    <div id="installment-info" class="hidden info-text">
+                        <p>Pembayaran akan dibagi 4 kali (DP 30% + 3 Cicilan sama rata).</p>
+                    </div>
+                </fieldset>
+                
+                <div id="summary-section" class="summary-box">
+                    <h5>Ringkasan Pembayaran</h5>
+                    <p>Harga Dasar Tur: <span id="summary-base-price">Rp 0</span></p>
+                    <hr>
+                    <p class="total-summary">Total Harga: <span id="summary-total-price">Rp 0</span></p>
+                    <p class="payment-due">Pembayaran Saat Ini (<span id="payment-type-label">Lunas</span>): <span id="summary-due">Rp 0</span></p>
+                    <p id="summary-installment-details" class="info-text hidden"></p>
+                </div>
+
+                <button type="button" class="btn-book" onclick="confirmBookingDetails()">Konfirmasi & Bayar</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

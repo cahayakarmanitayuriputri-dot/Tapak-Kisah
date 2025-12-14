@@ -1,0 +1,655 @@
+/* GLOBAL STYLES */
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #FFF8E1; /* Krem Muda */
+    color: #333;
+}
+
+.main-header {
+    background-color: #5D4037; /* Cokelat Tua */
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: 700;
+    display: flex;
+    align-items: center; /* Menyusun vertikal logo dan teks */
+    gap: 10px; /* Jarak antara logo dan teks */
+    font-family: 'Playfair Display', serif; /* Mempertahankan font unik untuk logo */
+}
+
+.site-logo {
+    height: 45px; /* Atur tinggi logo */
+    width: 45px;
+    object-fit: cover;
+    border-radius: 50%;
+    /* Agar logo terlihat jelas di latar belakang cokelat */
+    filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.5)); 
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #795548; /* Cokelat Sedang */
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 5%;
+    min-height: 50vh;
+}
+
+h3 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2em;
+    color: #5D4037;
+}
+
+/* HERO SECTION - MODIFIED FOR BACKGROUND IMAGE & FONT */
+.hero {
+    /* PENTING: Ganti jalur gambar ini */
+    background-image: url('hero-NEWEST.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    position: relative; 
+    background-color: #A1887F; 
+    color: white;
+    text-align: center;
+    padding: 100px 5%;
+    z-index: 1; 
+}
+
+/* Overlay agar teks terlihat jelas */
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.35); 
+    z-index: -1;
+}
+
+.hero .hero-content {
+    position: relative; 
+    z-index: 2; 
+}
+
+/* GAYA FONT KLASIK PADA HERO */
+.hero h1 {
+    font-size: 4em; 
+    font-weight: 900; 
+    margin-bottom: 5px; 
+    text-transform: uppercase;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif; 
+    font-size: 1.8em; 
+    font-weight: 400; 
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #004D40; /* Biru Tua/Teal: Tombol utama CTA */
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: 700;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #00796B;
+}
+
+
+/* TOUR CARDS */
+.tour-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tour-card, .trip-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    overflow: hidden; 
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tour-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.tour-card h4 {
+    color: #5D4037;
+    font-size: 1.5em;
+    margin-top: 0;
+}
+
+.price {
+    font-weight: 700;
+    color: #004D40; 
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+/* Gaya Tombol Lihat Detail */
+.btn-detail {
+    background-color: #795548; /* Cokelat Sedang untuk tombol Detail */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+    font-weight: 700;
+    /* Memberikan sedikit jarak dari tombol lain jika ada */
+    margin-right: 10px; 
+}
+
+.btn-detail:hover {
+    background-color: #5D4037; /* Cokelat Tua */
+}
+
+/* Gaya Tombol Pesan Sekarang (untuk modal booking) */
+.btn-book {
+    background-color: #004D40;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+    font-weight: 700;
+}
+
+.btn-book:hover {
+    background-color: #00796B;
+}
+
+/* SERVICES SECTION */
+.service-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background-color: #EFEBE9;
+    padding: 25px;
+    border-radius: 8px;
+    width: 300px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.service-card h4 {
+    color: #5D4037;
+    margin-top: 0;
+}
+
+/* MY TRIPS SECTION (New Styles) */
+.my-trips-section {
+    background-color: #F7F5F0;
+}
+
+.trip-card {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.trip-card .status {
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.status.Lunas {
+    background-color: #4CAF50; 
+    color: white;
+}
+
+.status.Cicilan-Berjalan {
+    background-color: #FFC107; 
+    color: #333;
+}
+
+.status.Lunas-Tertunda {
+    background-color: #F44336; 
+    color: white;
+}
+
+.trip-card h5 {
+    font-size: 1.2em;
+    margin-bottom: 5px;
+    color: #004D40;
+}
+
+.trip-card hr {
+    border: 0;
+    border-top: 1px dashed #ccc;
+    margin: 10px 0;
+}
+
+.trip-card .next-payment-info {
+    font-weight: bold;
+    color: #E65100; 
+    margin: 10px 0;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #5D4037;
+    color: white;
+    font-size: 0.9em;
+}
+
+/* MODAL STYLES (Diterapkan ke Modal Booking dan Detail) */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal-overlay.hidden {
+    display: none;
+}
+
+.modal-content {
+    background-color: #FFF8E1;
+    padding: 30px;
+    border-radius: 8px;
+    max-width: 500px;
+    width: 90%;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.close-button {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #5D4037;
+}
+
+/* DETAIL MODAL SPECIFIC STYLES */
+.detail-content {
+    max-width: 650px; /* Lebar lebih besar untuk detail */
+}
+
+.detail-content h3 {
+    text-align: left;
+    color: #5D4037;
+    border-bottom: 2px solid #5D4037;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.detail-content h4 {
+    color: #004D40; /* Teal Dark */
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+}
+
+.detail-content .price-detail {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #E65100; /* Orange for price emphasis */
+}
+
+.detail-content ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-top: 0;
+}
+
+.detail-content ul li {
+    padding: 5px 0;
+    border-bottom: 1px dashed #eee;
+    font-size: 0.95em;
+}
+
+.detail-content .includes-list li::before {
+    content: "✅";
+    margin-right: 8px;
+}
+
+.detail-content .excludes-list li::before {
+    content: "❌";
+    margin-right: 8px;
+    color: #F44336;
+}
+
+/* Make cta-button wide inside detail modal */
+#detail-booking-button {
+    width: 100%;
+    margin-top: 25px;
+    background-color: #E65100; /* Orange for direct booking CTA */
+    text-transform: uppercase;
+}
+
+#detail-booking-button:hover {
+    background-color: #FF7043; 
+}
+
+
+/* Modal Booking (Existing styles from here down) */
+.modal-content h4 {
+    color: #004D40;
+    margin-top: 0;
+    border-bottom: 2px solid #004D40;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.modal-content label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 700;
+    color: #5D4037;
+}
+
+.modal-content input[type="date"],
+.modal-content input[type="number"],
+.modal-content select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.form-step {
+    border: 1px solid #E0E0E0;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.form-step legend {
+    font-weight: 700;
+    color: #004D40;
+    padding: 0 10px;
+}
+
+.radio-group input, .radio-group label {
+    display: inline;
+}
+
+.radio-group label {
+    margin-right: 20px;
+    font-weight: normal;
+}
+
+#photographer-select-area {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #EFEBE9;
+    border-radius: 4px;
+}
+
+.summary-box {
+    background-color: #E0F2F1; 
+    border: 2px solid #004D40;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 6px;
+}
+
+.summary-box h5 {
+    color: #004D40;
+    margin-top: 0;
+}
+
+.total-summary {
+    font-size: 1.1em;
+    font-weight: 700;
+    color: #5D4037;
+}
+
+.payment-due {
+    font-size: 1.2em;
+    font-weight: 700;
+    color: #E65100; 
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #ccc;
+}
+
+.info-text {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 5px;
+}
+
+.gallery-section {
+    padding: 60px 20px;
+    background-color: #F8F4F0; /* Warna latar belakang ringan */
+    text-align: center;
+}
+
+.gallery-section h3 {
+    color: #5D4037;
+    margin-bottom: 30px;
+}
+
+.gallery-grid {
+    display: grid;
+    /* Membuat tata letak kolom yang responsif */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.gallery-item:hover {
+    transform: scale(1.03);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px; /* Tinggi tetap untuk seragam */
+    object-fit: cover; /* Memastikan gambar terpotong rapi */
+    display: block;
+}
+
+.more-info {
+    margin-top: 40px;
+    font-size: 1.1em;
+    font-weight: 700;
+    color: #004D40;
+}
+
+.about-section {
+    padding: 60px 20px;
+    background-color: #ffffff; 
+    text-align: center;
+}
+
+.about-section h3 {
+    color: #5D4037;
+    margin-bottom: 40px;
+}
+
+.profile-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.profile-text {
+    /* BARU: FLEX LAYOUT UNTUK LOGO DAN TEKS */
+    display: flex;
+    gap: 25px; /* Jarak antara logo dan teks */
+    align-items: flex-start; /* Logo sejajar di atas teks */
+    text-align: left; 
+    margin-bottom: 50px;
+    padding: 20px; 
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #fcfcfc;
+}
+
+.profile-content-wrapper {
+    flex-grow: 1; 
+}
+
+/* GAYA LOGO CIRCULAR DI SECTION ABOUT */
+.about-logo {
+    width: 80px; 
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%; /* Bentuk lingkaran */
+    flex-shrink: 0; /* Pastikan logo tidak menyusut saat layout berubah */
+    border: 4px solid #004D40; /* Border tebal untuk menonjolkan */
+    padding: 2px;
+}
+
+.profile-text h4 {
+    margin-top: 0; 
+    color: #5D4037;
+    font-size: 1.5em;
+}
+
+.profile-text p {
+    line-height: 1.6;
+    margin-bottom: 20;
+    color: #444;
+}
+
+.vision-mission-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dua kolom untuk Visi & Misi */
+    gap: 40px;
+    margin-top: 10px;
+}
+
+.vision-mission-grid h4 {
+    color: #004D40;
+    font-size: 1.3em;
+    border-bottom: 2px solid #EEE;
+    padding-bottom: 10px;
+}
+
+.vision-mission-grid ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+.vision-mission-grid li {
+    margin-bottom: 10px;
+    color: #666;
+}
+
+/* --- TATA LETAK TIM --- */
+
+.team-grid {
+    display: grid;
+    /* Tata letak yang responsif, minimal 150px per kolom */
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.team-member {
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #f7f7f7;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.team-member img {
+    width: 100%;
+    max-width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%; /* Membuat foto berbentuk lingkaran */
+    margin-bottom: 10px;
+    border: 3px solid #795548;
+}
+
+.team-member h5 {
+    color: #5D4037;
+    margin: 5px 0 0;
+    font-size: 1.1em;
+}
+
+.team-member .position {
+    color: #004D40;
+    font-weight: 700;
+    font-size: 0.9em;
+    margin-top: 0;
+}
+
+/* --- MEDIA QUERIES untuk tata letak tim di layar kecil --- */
+@media (max-width: 768px) {
+    .vision-mission-grid {
+        grid-template-columns: 1fr; /* Visi & Misi menjadi satu kolom di HP */
+    }
+}
